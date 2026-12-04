@@ -1,4 +1,4 @@
-# Fastify Production-Ready Boilerplate
+# Fastify Boilerplate Production-Ready
 
 A clean, opinionated starting point for Node.js services built with **Fastify, Knex and PostgreSQL**.
 
